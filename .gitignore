@@ -1,0 +1,20 @@
+# Local settings, credentials, and monitor output
+.env*
+!.env.example
+*.env
+.pickup/
+*.log*
+state-*.json
+state-*.tmp
+*.plist
+*.png
+*.jpg
+*.jpeg
+*.pem
+*.key
+
+# Local development
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
